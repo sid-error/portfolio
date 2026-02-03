@@ -1,18 +1,38 @@
 function Skills() {
   return (
     <section>
-      <h2>Skills</h2>
-      <p>
-        I enjoy working across the stack, with a strong foundation in programming
-        and problem solving.
-      </p>
+      <h2>Skills & Technologies</h2>
 
-      <ul className="skills-list">
-        <li>Programming: C, C++, Python, Java, JavaScript</li>
-        <li>Web: React, HTML, CSS, Node.js</li>
-        <li>Databases: MySQL, SQLite</li>
-        <li>Tools: Git, Linux, VS Code</li>
-      </ul>
+      <div className="skills-grid">
+        <div className="skill-card">
+          <h3>Languages</h3>
+          <p>
+            C, C++, Python, Java, JavaScript, Haskell, HTML, CSS, Typescript
+          </p>
+        </div>
+
+        <div className="skill-card">
+          <h3>Frameworks and Libraries</h3>
+          <p>
+            React, React Native, Expo Go, Node.js, Vite
+          </p>
+        </div>
+
+        <div className="skill-card">
+          <h3>Databases</h3>
+          <p>
+            MySQL, SQLite
+          </p>
+        </div>
+
+        <div className="skill-card">
+          <h3>Tools & Platforms</h3>
+          <p>
+            Git, Github, VS Code, Linux, STM32, CoppeliaSim, RemixIDE, Matlab, Raspberry Pi
+          </p>
+        </div>
+        
+      </div>
     </section>
   )
 }

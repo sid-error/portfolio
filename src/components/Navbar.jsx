@@ -1,7 +1,7 @@
 function Navbar() {
   return (
     <nav>
-      <h2>Sidharth</h2>
+      <h2>Welcome Fellow Devs 👋</h2>
     </nav>
   )
 }
